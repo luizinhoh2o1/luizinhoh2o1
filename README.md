@@ -19,7 +19,7 @@
 
 ## About Me
 
-Software Developer with 7 years of experience in software development and 12 years in IT.
+Software Developer with 8 years of experience in software development and 12 years in IT.
 
 Bachelor’s Degree in Systems Analysis and Development.
 
