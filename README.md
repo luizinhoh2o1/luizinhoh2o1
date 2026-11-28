@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Animated Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff41,50:00b300,100:003300&height=200&section=header&text=Alessandro%20Mota&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Engineer%20%7C%207%2B%20Years%20building%20systems&descAlignY=58&descSize=18&descColor=a8ff78"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff41,50:00b300,100:003300&height=200&section=header&text=Alessandro%20Mota&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Engineer%20%7C%208%2B%20Years%20building%20systems&descAlignY=58&descSize=18&descColor=a8ff78"/>
 
 <!-- Typing SVG -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Software+Developer+%7C+7%2B+years;%7C+12+years+in+IT;Angular+%7C+.NET+%7C+AWS+%7C+Docker" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Software+Developer+%7C+8%2B+years;%7C+12+years+in+IT;Angular+%7C+.NET+%7C+AWS+%7C+Docker" alt="Typing SVG" />
 </a>
 
 <br/>
